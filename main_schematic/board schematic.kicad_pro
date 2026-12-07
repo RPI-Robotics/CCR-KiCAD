@@ -657,17 +657,37 @@
     "top_level_sheets": [
       {
         "filename": "board schematic.kicad_sch",
-        "name": "board schematic",
+        "name": "Root",
         "uuid": "5a6379c8-1126-4f97-a2c5-94ed45de43af"
       }
     ],
-    "used_designators": "12V_to_5V_DC\\-DC_Converter1,Ethernet_Switch1,POE_Injector1,12_to_12(10A)_Buck_Converter1,12_to_12(3A)_Buck_Converter1,Battery\\-12V1,ORIN_AGX1,R1-2,Wireless_Access_Point1,Lidar1,Zed_2I_Cam1,CAN_to_Analog1",
+    "used_designators": "12V_to_5V_DC\\-DC_Converter1,Ethernet_Switch1,POE_Injector1,12_to_12(10A)_Buck_Converter1,12_to_12(3A)_Buck_Converter1,Battery\\-12V1,ORIN_AGX1,R1-2,Wireless_Access_Point1,Lidar1,Zed_2I_Cam1,CAN_to_Analog1,U1,BT1,CB1,F1-8",
     "variants": []
   },
   "sheets": [
     [
       "5a6379c8-1126-4f97-a2c5-94ed45de43af",
-      "board schematic"
+      "Root"
+    ],
+    [
+      "6ebd249b-0400-4443-9a1c-18674c005408",
+      "Power_Input"
+    ],
+    [
+      "36370133-91af-4158-9e0c-8470710d3dd1",
+      "Power_Distro"
+    ],
+    [
+      "95ba6563-2a99-4fd3-b8db-39058dbb6757",
+      "Emergency_Stop"
+    ],
+    [
+      "c81a57ea-af71-46a2-9e2f-5c4ca3264c94",
+      "Motor_Controllers"
+    ],
+    [
+      "71fc4fd9-9eb9-447c-bcb0-840c672df9c3",
+      "Sensors_Compute"
     ]
   ],
   "text_variables": {},

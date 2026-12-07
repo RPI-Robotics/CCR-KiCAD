@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "rrc_igvc_main_schematic") (type "KiCad") (uri "${KIPRJMOD}/rrc_igvc_main_schematic.kicad_sym") (options "") (descr ""))
+	(lib (name "RRC_IGVC_Main_Schematic") (type "KiCad") (uri "${KIPRJMOD}/RRC_IGVC_Main_Schematic.kicad_sym") (options "") (descr ""))
+)
