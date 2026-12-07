@@ -1327,6 +1327,22 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 127 162.56)
+		(uuid "1b3f1671-5367-4e68-8278-f79e55bbd3dc")
+	)
+	(no_connect
+		(at 127 152.4)
+		(uuid "2e893ac2-a5d7-45ac-9042-ee356c0e273c")
+	)
+	(no_connect
+		(at 127 167.64)
+		(uuid "6526b27f-6cc6-4f5d-a788-934e85c9f4bb")
+	)
+	(no_connect
+		(at 127 157.48)
+		(uuid "b3524bd2-2476-48c2-a659-78e7d9ef7006")
+	)
 	(wire
 		(pts
 			(xy 143.51 57.15) (xy 144.78 57.15)
@@ -1336,6 +1352,76 @@
 			(type default)
 		)
 		(uuid "01a53be3-db25-4263-9ccb-6bed905a7c61")
+	)
+	(wire
+		(pts
+			(xy 121.92 101.6) (xy 127 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c213c07-fcaa-47fd-937e-43fce39dabd8")
+	)
+	(wire
+		(pts
+			(xy 121.92 111.76) (xy 127 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10322235-5389-457e-a256-7f292a2aff72")
+	)
+	(wire
+		(pts
+			(xy 121.92 142.24) (xy 127 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20c9cba6-5dae-4d47-ba4e-694ee586dcb6")
+	)
+	(wire
+		(pts
+			(xy 121.92 91.44) (xy 127 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b367501-9987-4033-a506-2ddb9add6b49")
+	)
+	(wire
+		(pts
+			(xy 121.92 106.68) (xy 127 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4286e208-7890-4e64-ac1f-53b45b01457d")
+	)
+	(wire
+		(pts
+			(xy 121.92 127) (xy 127 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48aabe8b-1740-4372-829a-ef1c860dac36")
+	)
+	(wire
+		(pts
+			(xy 121.92 121.92) (xy 127 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5498893f-56bf-4480-a089-834cb459166d")
 	)
 	(wire
 		(pts
@@ -1376,6 +1462,188 @@
 			(type default)
 		)
 		(uuid "8f9947ff-f4d6-4047-89cb-ea0fc4a7621a")
+	)
+	(wire
+		(pts
+			(xy 121.92 147.32) (xy 127 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a801266-0493-4276-9896-2718ac99c2ed")
+	)
+	(wire
+		(pts
+			(xy 121.92 96.52) (xy 127 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1365b96-07a6-402d-9d60-8a50db1f7fd4")
+	)
+	(wire
+		(pts
+			(xy 121.92 132.08) (xy 127 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3e0d1ff-9f57-4234-9ed6-704c8079ca9d")
+	)
+	(wire
+		(pts
+			(xy 121.92 137.16) (xy 127 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88e5ec1-f293-4deb-b059-ed48a196e31f")
+	)
+	(wire
+		(pts
+			(xy 121.92 116.84) (xy 127 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed2e134c-4993-4e32-91c7-ea526f404281")
+	)
+	(hierarchical_label "PoE+"
+		(shape input)
+		(at 121.92 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1345ebf4-e0bd-4ff8-baa6-a41781175c4a")
+	)
+	(hierarchical_label "LiDAR+"
+		(shape input)
+		(at 121.92 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "15254a6b-23fc-4cb2-a645-d26aece096ff")
+	)
+	(hierarchical_label "LiDAR-"
+		(shape input)
+		(at 121.92 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2efbacd6-a716-4eba-a8fd-766699d59b97")
+	)
+	(hierarchical_label "ODrive2-"
+		(shape input)
+		(at 121.92 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d08ff76-e00e-475e-a41e-dfe39b1ac3ed")
+	)
+	(hierarchical_label "BuckConverter2+"
+		(shape input)
+		(at 121.92 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "551e6572-c931-4319-bee6-f4e25162b174")
+	)
+	(hierarchical_label "BuckConverter1-"
+		(shape input)
+		(at 121.92 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c8a4074-eca7-4fcf-88f8-8358c7697d5e")
+	)
+	(hierarchical_label "PoE-"
+		(shape input)
+		(at 121.92 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b9f6c5fd-d16a-46c9-b2f9-1adaad3df4e9")
+	)
+	(hierarchical_label "BuckConverter2-"
+		(shape input)
+		(at 121.92 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c88a537a-ee40-4f53-aa60-48c59adf6ee0")
+	)
+	(hierarchical_label "BuckConverter1+"
+		(shape input)
+		(at 121.92 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ccbc1d53-6799-4b9d-ab16-9bac6de14d02")
+	)
+	(hierarchical_label "ODrive1+"
+		(shape input)
+		(at 121.92 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "db076d91-896d-4447-af25-0782a1e8285b")
+	)
+	(hierarchical_label "ODrive1-"
+		(shape input)
+		(at 121.92 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e8b9347c-634e-458c-bb9f-bba0b7315fb6")
+	)
+	(hierarchical_label "ODrive2+"
+		(shape input)
+		(at 121.92 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb092926-b924-4374-8f04-dbbe00af3ccd")
 	)
 	(symbol
 		(lib_id "Device:Fuse_Small")
