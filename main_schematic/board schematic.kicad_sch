@@ -205,7 +205,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c81a57ea-af71-46a2-9e2f-5c4ca3264c94")
-		(property "Sheetname" "Motor_Controllers"
+		(property "Sheetname" "Motors_Controllers (page 5)"
 			(at 273.05 187.2484 0)
 			(show_name no)
 			(do_not_autoplace no)

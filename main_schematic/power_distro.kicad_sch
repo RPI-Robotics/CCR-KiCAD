@@ -1178,22 +1178,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "buck_converter_2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.874 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "buck_converter_2_0_1"
+				(rectangle
+					(start -7.62 3.81)
+					(end 7.62 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "buck_converter_2_1_1"
+				(pin power_out line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "Vout+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -10.16 -1.27 0)
+					(length 2.54)
+					(name "Vout-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name "Vin+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 -1.27 180)
+					(length 2.54)
+					(name "Vin-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(no_connect
 		(at 110.49 160.02)
 		(uuid "7ca73088-a99b-4539-b47a-e758a1e59250")
 	)
 	(no_connect
-		(at 110.49 149.86)
-		(uuid "88f3ee33-02da-4625-bc56-eb84ebc460db")
-	)
-	(no_connect
 		(at 110.49 154.94)
 		(uuid "a955ff5e-8240-471f-b0a0-f16d9158df66")
 	)
-	(no_connect
-		(at 110.49 144.78)
-		(uuid "e4247439-f44a-49f2-a210-b4735b52d91d")
+	(wire
+		(pts
+			(xy 93.98 146.05) (xy 100.33 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a859a92-3694-4c21-a89d-b26eb14a41e7")
 	)
 	(wire
 		(pts
@@ -1257,6 +1407,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 148.59) (xy 93.98 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54f48a63-ab3e-4cfc-acf7-ef12b19f295a")
+	)
+	(wire
+		(pts
 			(xy 100.33 109.22) (xy 100.33 107.95)
 		)
 		(stroke
@@ -1294,6 +1454,26 @@
 			(type default)
 		)
 		(uuid "72b74fb6-46a4-4fdd-a349-332ead0f614c")
+	)
+	(wire
+		(pts
+			(xy 100.33 144.78) (xy 110.49 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "746dd168-ffb0-4ab8-8d78-4bae4f9c950e")
+	)
+	(wire
+		(pts
+			(xy 100.33 146.05) (xy 100.33 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c6eb24-0c28-4c02-b527-c715c52fdfe3")
 	)
 	(wire
 		(pts
@@ -1357,6 +1537,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 149.86) (xy 100.33 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb101533-a246-49db-9792-fe7673b045ae")
+	)
+	(wire
+		(pts
 			(xy 93.98 105.41) (xy 100.33 105.41)
 		)
 		(stroke
@@ -1374,6 +1564,16 @@
 			(type default)
 		)
 		(uuid "ddcec7bb-7e98-4335-9b18-cd15c65d2a4f")
+	)
+	(wire
+		(pts
+			(xy 110.49 149.86) (xy 100.33 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4301d51-20b8-4bf1-8f6d-0f48bcd2d6e2")
 	)
 	(wire
 		(pts
@@ -2115,6 +2315,92 @@
 			(project "board schematic"
 				(path "/5a6379c8-1126-4f97-a2c5-94ed45de43af/36370133-91af-4158-9e0c-8470710d3dd1"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "buck_converter_2")
+		(lib_id "RRC_IGVC_Main_Schematic:buck_converter")
+		(at 83.82 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6156f3b0-4c86-4632-91df-12b562d7aea5")
+		(property "Reference" "U4"
+			(at 83.82 141.732 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 83.82 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "d453495b-766c-432d-b1a4-8058f1147867")
+		)
+		(pin ""
+			(uuid "d1334dd4-c9f5-4409-b474-0c6d01502559")
+		)
+		(pin ""
+			(uuid "6a4198b2-4817-4e5c-8f3c-9f5370bb7d3b")
+		)
+		(pin ""
+			(uuid "020b8ef1-5a2b-400b-ad6c-f7bd7bb235aa")
+		)
+		(instances
+			(project "board schematic"
+				(path "/5a6379c8-1126-4f97-a2c5-94ed45de43af/36370133-91af-4158-9e0c-8470710d3dd1"
+					(reference "U4")
 					(unit 1)
 				)
 			)
